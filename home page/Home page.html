@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<link rel="stylesheet" href="/home page/homepage.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <!-- LOGO SECTION -->
+    <div class="brand-group">
+
+        <a href="/home page/Home page.html" class="brand">
+            <img src="/NairobiUnted/images/logo.png"
+                 alt="Nairobi United Logo"
+                 class="header-logo">
+
+            <span class="logo">Nairobi United.</span>
+        </a>
+
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <!-- HAMBURGER BUTTON -->
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- NAVIGATION LINKS -->
+        <ul class="nav-links" id="nav-links">
+
+            <li><a href="/home page/Home page.html">Home</a></li>
+
+            <li><a href="/aboutus/aboutus.html">About Us</a></li>
+
+            <li><a href="/NairobiUnted/players.html">Players</a></li>
+
+            <li><a href="/events2/index.html">Events</a></li>
+
+            <!-- DROPDOWN -->
+            <li class="dropdown">
+
+                <button class="dropdown-toggle"
+                        id="dropdown-toggle"
+                        aria-expanded="false">
+                    Sign Up <span>:</span>
+                </button>
+
+                <ul class="dropdown-menu">
+                    <li><a href="/signup.html">Sign Up</a></li>
+                    <li><a href="/login.html">Log In</a></li>
+                </ul>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+ 
+<main>
+
+    <!-- IMAGE SLIDER - FIRST -->
+    <section class="image-slider">
+
+        <div class="slider-container" id="slider-container">
+
+            <!-- SLIDE 1 -->
+            <a href="/aboutus/aboutus.html" class="slide">
+                <img src="/home page/aboutus.jpg" alt="Web Design">
+
+                <div class="slide-content">
+                    <h1>ABOUT US</h1>
+                    <p>What better way find more about us than seeing our story.</p>
+                    <span>view our story →</span>
+                </div>
+            </a>
+
+            <!-- SLIDE 2 -->
+            <a href="/events2/index.html" class="slide">
+                <img src="/home page/events.tickets.jpg" alt="Branding">
+
+                <div class="slide-content">
+                    <h1>EVENTS AND TICKETS</h1>
+                    <p>Come over and witness glory with your own eyes.</p>
+                    <span>book now →</span>
+                </div>
+            </a>
+
+            <!-- SLIDE 3 -->
+            <a href="/NairobiUnted/players.html" class="slide">
+                <img src="/home page/player.jpg" alt="Development">
+
+                <div class="slide-content">
+                    <h1>PLAYERS PAGE</h1>
+                    <p>Become a true fan of Nairobi United by better knowing our talented players.</p>
+                    <span>Explore More →</span>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- SLIDER ARROWS -->
+        <button class="slider-btn prev" id="prev" aria-label="Previous slide">
+         &#10094;
+         </button>
+
+        <button class="slider-btn next" id="next" aria-label="Next slide">
+         &#10095;
+        </button>
+        <!-- SLIDER DOTS -->
+        <div class="slider-dots">
+          <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+        </div>   
+
+    </section>
+
+
+<!-- PLAYER SPOTLIGHT SECTION -->
+<section class="player-spotlight">
+
+    <div class="spotlight-heading">
+        <p>MEET THE TEAM</p>
+        <h2>PLAYER SPOTLIGHT</h2>
+    </div>
+
+    <div class="spotlight-container">
+
+        <div class="spotlight-image">
+            <img src="/NairobiUnted/images/player 15.jpg"
+                 alt="Nairobi United featured player">
+        </div>
+
+        <div class="spotlight-info">
+
+            <span class="player-label">PLAYER OF THE WEEK</span>
+
+            <h2>Jasmine adele</h2>
+
+            <h3>Midfielder 10</h3>
+
+            <p>
+                Meet one of the talented players representing
+                Nairobi United. Known for his creativity,
+                determination and outstanding performance
+                on the football pitch.
+            </p>
+
+            <a href="/NairobiUnted/players.html"
+               class="spotlight-btn">
+                VIEW PLAYER PROFILE →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================= -->
+<!-- TICKETS SLIDER SECTION -->
+<!-- ================================= -->
+
+<section class="tickets-section">
+
+    <div class="tickets-heading">
+
+        <div>
+            <p>BE PART OF THE ACTION</p>
+            <h2>MATCH TICKETS</h2>
+        </div>
+
+        <a href="/events2/index.html" class="all-tickets">
+            VIEW ALL TICKETS →
+        </a>
+
+    </div>
+
+
+    <div class="tickets-slider">
+
+        <!-- PREVIOUS BUTTON -->
+        <button class="ticket-arrow ticket-prev"
+                id="ticket-prev"
+                aria-label="Previous tickets">
+            &#10094;
+        </button>
+
+
+        <!-- TICKET SLIDER TRACK -->
+        <div class="ticket-window">
+
+            <div class="ticket-track" id="ticket-track">
+
+
+                <!-- TICKET 1 -->
+                <div class="ticket-card">
+
+                    <img src="/events2/event 1.jpg"
+                         alt="Football match">
+
+                    <div class="ticket-info">
+
+                        <span class="ticket-status">UPCOMING MATCH</span>
+
+                        <h3>Nairobi United Matchday</h3>
+
+                        <p>Come support your team live in action.</p>
+
+                        <div class="ticket-bottom">
+
+                            <span>From KSh 500</span>
+
+                            <a href="/events2/index.html">
+                                BOOK NOW
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TICKET 2 -->
+                <div class="ticket-card">
+
+                    <img src="/events2/event 2.jpg"
+                         alt="Football stadium">
+
+                    <div class="ticket-info">
+
+                        <span class="ticket-status">UPCOMING MATCH</span>
+
+                        <h3>Home Game Experience</h3>
+
+                        <p>Experience the excitement of matchday.</p>
+
+                        <div class="ticket-bottom">
+
+                            <span>From KSh 500</span>
+
+                            <a href="/events2/index.html">
+                                BOOK NOW
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TICKET 3 -->
+                <div class="ticket-card">
+
+                    <img src="/events2/event 3.jpg"
+                         alt="Football supporters">
+
+                    <div class="ticket-info">
+
+                        <span class="ticket-status">SPECIAL EVENT</span>
+
+                        <h3>Football Fan Experience</h3>
+
+                        <p>Join fellow supporters and celebrate football.</p>
+
+                        <div class="ticket-bottom">
+
+                            <span>From KSh 300</span>
+
+                            <a href="/events2/index.html">
+                                BOOK NOW
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TICKET 4 -->
+                <div class="ticket-card">
+
+                    <img src="/events2/event 4.jpg"
+                         alt="Football players">
+
+                    <div class="ticket-info">
+
+                        <span class="ticket-status">UPCOMING MATCH</span>
+
+                        <h3>Another Matchday</h3>
+
+                        <p>Don't miss the next football experience.</p>
+
+                        <div class="ticket-bottom">
+
+                            <span>From KSh 500</span>
+
+                            <a href="/events2/index.html">
+                                BOOK NOW
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- NEXT BUTTON -->
+        <button class="ticket-arrow ticket-next"
+                id="ticket-next"
+                aria-label="Next tickets">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+
+
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND INFORMATION -->
+        <div class="footer-column footer-brand">
+            <a href="/home page/Home page.html" class="footer-logo">Nairobi United.</a>
+
+            <p>
+                we bring the best football experience to our fans through thrilling matches,
+                 engaging events, and a strong sense of community.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="/home page/Home page.html">Home</a></li>
+                <li><a href="/aboutus/aboutus.html">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        
+
+        <!-- CONTACT -->
+        <div class="footer-column">
+            <h3>Get In Touch</h3>
+
+            <ul>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="mailto:YOUR-EMAIL@example.com">Email Us</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 Nairobi United. All Rights Reserved.
+        </p>
+
+        <p>where art meets skill.</p>
+    </div>
+
+</footer>
+
+
+
+<script>
+
+// MOBILE MENU
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+const dropdownToggle = document.getElementById("dropdown-toggle");
+const dropdown = document.querySelector(".dropdown");
+
+menuToggle.addEventListener("click", function() {
+
+    navLinks.classList.toggle("open");
+    menuToggle.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+dropdownToggle.addEventListener("click", function() {
+
+    dropdown.classList.toggle("open");
+
+    const isOpen = dropdown.classList.contains("open");
+
+    dropdownToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+        menuToggle.classList.remove("active");
+        dropdown.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        dropdownToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        navLinks.classList.remove("open");
+        menuToggle.classList.remove("active");
+        dropdown.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        dropdownToggle.setAttribute("aria-expanded", "false");
+
+    }
+
+});
+
+// IMAGE SLIDER
+
+const sliderContainer = document.getElementById("slider-container");
+
+const slides = document.querySelectorAll(".slide");
+
+const dots = document.querySelectorAll(".dot");
+
+const nextBtn = document.getElementById("next");
+
+const prevBtn = document.getElementById("prev");
+
+// Current slide
+let currentSlide = 0;
+
+
+// DISPLAY SLIDE
+function showSlide(index) {
+
+    // Keep index within slide limits
+    if (index >= slides.length) {
+        currentSlide = 0;
+    } 
+    else if (index < 0) {
+        currentSlide = slides.length - 1;
+    } 
+    else {
+        currentSlide = index;
+    }
+
+    // Move slider
+    sliderContainer.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+
+    // Update active dots
+    dots.forEach(function(dot, i) {
+
+        dot.classList.toggle(
+            "active",
+            i === currentSlide
+        );
+
+    });
+
+}
+
+
+// NEXT BUTTON
+nextBtn.addEventListener("click", function(event) {
+
+    event.stopPropagation();
+
+    showSlide(currentSlide + 1);
+
+});
+
+
+// PREVIOUS BUTTON
+prevBtn.addEventListener("click", function(event) {
+
+    event.stopPropagation();
+
+    showSlide(currentSlide - 1);
+
+});
+
+
+// DOT NAVIGATION
+dots.forEach(function(dot, index) {
+
+    dot.addEventListener("click", function(event) {
+
+        event.stopPropagation();
+
+        showSlide(index);
+
+    });
+
+});
+
+
+// AUTOMATIC SLIDING
+let autoSlide = setInterval(function() {
+
+    showSlide(currentSlide + 1);
+
+}, 5000);
+
+
+// PAUSE WHEN MOUSE ENTERS SLIDER
+const imageSlider = document.querySelector(".image-slider");
+
+imageSlider.addEventListener("mouseenter", function() {
+
+    clearInterval(autoSlide);
+
+});
+
+
+// RESUME WHEN MOUSE LEAVES
+imageSlider.addEventListener("mouseleave", function() {
+
+    autoSlide = setInterval(function() {
+
+        showSlide(currentSlide + 1);
+
+    }, 5000);
+
+});
+
+// =====================================
+// TICKET SLIDER
+// =====================================
+
+const ticketTrack = document.getElementById("ticket-track");
+
+const ticketWindow = document.querySelector(".ticket-window");
+
+const ticketNext = document.getElementById("ticket-next");
+
+const ticketPrev = document.getElementById("ticket-prev");
+
+let ticketPosition = 0;
+
+
+// CALCULATE MAXIMUM SLIDER MOVEMENT
+function getMaxTicketPosition() {
+
+    return Math.max(
+        0,
+        ticketTrack.scrollWidth - ticketWindow.clientWidth
+    );
+
+}
+
+
+// MOVE TICKET SLIDER
+function moveTickets(direction) {
+
+    const firstCard = ticketTrack.querySelector(".ticket-card");
+
+    const cardWidth = firstCard.getBoundingClientRect().width;
+
+    const gap = parseFloat(
+        getComputedStyle(ticketTrack).gap
+    ) || 0;
+
+    const movement = cardWidth + gap;
+
+    ticketPosition += direction * movement;
+
+    // Prevent moving beyond available tickets
+    ticketPosition = Math.max(
+        0,
+        Math.min(ticketPosition, getMaxTicketPosition())
+    );
+
+    ticketTrack.style.transform =
+        `translateX(-${ticketPosition}px)`;
+
+}
+
+
+// NEXT TICKET
+ticketNext.addEventListener("click", function() {
+
+    moveTickets(1);
+
+});
+
+
+// PREVIOUS TICKET
+ticketPrev.addEventListener("click", function() {
+
+    moveTickets(-1);
+
+});
+
+
+// RESET SLIDER WHEN SCREEN SIZE CHANGES
+window.addEventListener("resize", function() {
+
+    ticketPosition = Math.min(
+        ticketPosition,
+        getMaxTicketPosition()
+    );
+
+    ticketTrack.style.transform =
+        `translateX(-${ticketPosition}px)`;
+
+});
+
+// =====================================
+// SMART AUTO-HIDING NAVBAR
+// =====================================
+
+const header = document.querySelector(".site-header");
+
+let lastScrollPosition = window.scrollY;
+
+let scrollThreshold = 10;
+
+// Detect scrolling
+window.addEventListener("scroll", function() {
+
+    const currentScroll = window.scrollY;
+
+    // Always show navbar at the top
+    if (currentScroll <= 50) {
+
+        header.classList.remove("nav-hidden");
+
+    }
+
+    // Scrolling down: hide navbar
+    else if (currentScroll > lastScrollPosition + scrollThreshold) {
+
+        header.classList.add("nav-hidden");
+
+    }
+
+    // Scrolling up: show navbar
+    else if (currentScroll < lastScrollPosition - scrollThreshold) {
+
+        header.classList.remove("nav-hidden");
+
+    }
+
+    lastScrollPosition = currentScroll;
+
+});
+
+
+// SHOW NAVBAR WHEN MOUSE MOVES TO TOP
+
+document.addEventListener("mousemove", function(event) {
+
+    if (event.clientY <= 15) {
+
+        header.classList.remove("nav-hidden");
+
+    }
+
+});
+
+
+
+</script>
+
+</body>
+</html>
+
+
+

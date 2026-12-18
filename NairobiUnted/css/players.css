@@ -1,0 +1,307 @@
+/*
+   Players page only (players.html)
+   Theme: navy blue and gold */
+
+/*  A-Z find bar */
+nav.letters
+{
+    background-color: #061230;
+    border: 1px solid gold;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+nav.letters li
+{
+    margin: 2px;
+}
+
+nav.letters a, nav.letters li.empty
+{
+    display: inline-block;
+    width: 30px;
+    padding: 6px 0px;
+    background-color: gold;
+    color: #061230;
+    border-radius: 5px;
+    text-align: center;
+}
+
+nav.letters a:hover
+{
+    background-color: white;
+    color: #061230;
+}
+
+/* letters with no player are dimmed */
+nav.letters li.empty
+{
+    background-color: #3a4a6b;
+    color: #9fb0d0;
+}
+
+/*  Player list (boxes side by side) */
+section
+{
+    margin-bottom: 30px;
+}
+
+ul.player-list
+{
+    list-style-type: none;
+    padding: 0px;
+}
+
+ul.player-list li
+{
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    margin: 1%;
+}
+
+ul.player-list a
+{
+    display: block;
+    padding: 12px;
+    background-color: #061230;
+    border: 1px solid gold;
+    border-left: 8px solid gold;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+ul.player-list a:hover
+{
+    background-color: gold;
+    color: #061230;
+}
+
+/* jersey number shown as a gold badge */
+ul.player-list strong
+{
+    display: inline-block;
+    background-color: gold;
+    color: #061230;
+    min-width: 24px;
+    padding: 2px 6px;
+    margin-right: 5px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/*  Managers (side by side)  */
+article.manager
+{
+    display: inline-block;
+    vertical-align: top;
+    width: 44%;
+    margin: 1%;
+    padding: 15px;
+    text-align: center;
+    background-color: #061230;
+    border: 2px solid gold;
+    border-top: 8px solid gold;
+    border-radius: 5px;
+}
+
+article.manager img
+{
+    border: 3px solid gold;
+    border-radius: 70px;
+}
+
+article.manager h3
+{
+    color: gold;
+    margin: 10px 0px 0px 0px;
+}
+
+a.view
+{
+    display: inline-block;
+    background-color: gold;
+    color: #061230;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+a.view:hover
+{
+    background-color: white;
+    color: #061230;
+}
+
+/*  Rankings table  */
+table, th, td
+{
+    border: 1px solid gold;
+    border-collapse: collapse;
+}
+
+table
+{
+    width: 100%;
+    background-color: #061230;
+}
+
+th, td
+{
+    padding: 10px;
+    text-align: center;
+}
+
+th
+{
+    background-color: gold;
+    color: #061230;
+}
+
+caption
+{
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* top scorer row stands out */
+tr.top td
+{
+    background-color: gold;
+    color: #061230;
+    font-weight: bold;
+}
+
+tr.top a
+{
+    color: #061230;
+}
+
+/*Become a player */
+section.join
+{
+    text-align: center;
+    background-color: #061230;
+    border: 2px solid gold;
+    border-top: 5px solid gold;
+    border-radius: 5px;
+    padding: 25px;
+}
+
+a.button
+{
+    display: inline-block;
+    background-color: gold;
+    color: #061230;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+}
+
+a.button:hover
+{
+    background-color: white;
+    color: #061230;
+}
+
+/* ---------- Pop-up card ----------
+   Hidden by default. When its link is clicked, the
+   browser "targets" it (:target) and shows it over the
+   page with a blurred background. */
+article.overlay
+{
+    display: none;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(6, 18, 48, 0.7);
+    backdrop-filter: blur(8px);
+    overflow: auto;
+    z-index: 10;
+}
+
+article.overlay:target
+{
+    display: block;
+}
+
+section.card
+{
+    width: 320px;
+    max-width: 85%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #061230;
+    border: 3px solid gold;
+    border-top: 10px solid gold;
+    border-radius: 10px;
+    text-align: center;
+}
+
+section.card h3
+{
+    color: gold;
+    font-size: 26px;
+    margin: 10px;
+}
+
+section.card figcaption
+{
+    display: inline-block;
+    background-color: gold;
+    color: #061230;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 4px 16px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+section.card img
+{
+    border: 3px solid gold;
+    border-radius: 80px;
+}
+
+a.close
+{
+    display: block;
+    text-align: right;
+    color: gold;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* stats list inside the card */
+section.card dt
+{
+    display: inline-block;
+    width: 50%;
+    text-align: left;
+    color: gold;
+    font-weight: bold;
+    padding: 5px 0px;
+}
+
+section.card dd
+{
+    display: inline-block;
+    width: 45%;
+    text-align: right;
+    margin: 0px;
+}
+
+/* stops non-square photos from stretching and keeps faces in view */
+article.manager img, section.card img
+{
+    object-fit: cover;
+    object-position: center top;
+}

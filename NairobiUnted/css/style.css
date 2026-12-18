@@ -1,0 +1,323 @@
+/*
+   Nairobi United - SHARED stylesheet
+   Theme: navy blue and gold */
+
+/* =====================================
+   NAIRОBI UNITED SHARED HEADER
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: navy;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 85px;
+    padding: 10px 5%;
+    z-index: 10000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #111827;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.35s ease-in-out;
+}
+
+/* Hide header when scrolling down */
+
+.site-header.nav-hidden {
+    transform: translateY(-100%);
+}
+
+/* Keep space for the fixed header */
+
+body {
+    padding-top: 85px;
+}
+
+/* LOGO */
+
+.brand-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.header-logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
+    letter-spacing: 0.5px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a,
+.dropdown-toggle {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.dropdown-toggle:hover {
+    color: #c9a227;
+}
+
+/* ACTIVE PAGE */
+
+.nav-links a.active {
+    color: #c9a227;
+}
+
+/* SIGN UP DROPDOWN */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 140px;
+    background: #111827;
+    list-style: none;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown.open .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    background: white;
+    margin: 5px;
+    border-radius: 3px;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 850px) {
+
+    .site-header {
+        padding: 10px 4%;
+    }
+
+    .header-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        flex: 0;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        background: #111827;
+        padding: 15px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 12px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        text-align: center;
+    }
+}
+
+
+nav a.login:hover
+{
+    background-color: navy;
+    color: gold;
+}
+
+/* General content */
+main {
+    padding: 105px 20px 20px;
+}
+
+h2
+{
+    color: gold;
+}
+
+a
+{
+    color: gold;
+}
+
+/* Footer */
+.footer {
+    background: #111827;
+    color: white;
+    padding: 65px 8% 20px;
+}
+
+/* FOOTER LAYOUT */
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+/* FOOTER LOGO */
+.footer-logo {
+    display: inline-block;
+    color: #c9a227;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+/* FOOTER DESCRIPTION */
+.footer-brand p {
+    color: #b8bec9;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+/* FOOTER HEADINGS */
+.footer-column h3 {
+    color: #c9a227;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER LISTS */
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 13px;
+}
+
+.footer-column ul li a {
+    color: #b8bec9;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #c9a227;
+    padding-left: 5px;
+}
+
+/* COPYRIGHT SECTION */
+.footer-bottom {
+    border-top: 1px solid #374151;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #9ca3af;
+    font-size: 14px;
+}
